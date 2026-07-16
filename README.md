@@ -1,7 +1,7 @@
 <div align="center">
 
 
-<img width="300" height="300" alt="ezgif com-gif-maker" src="https://github.com/user-attachments/assets/cb1f3b5f-6095-4264-9d3f-dd0ef1bf48ae" />
+<img width="200" height="200" alt="ezgif com-gif-maker" src="https://github.com/user-attachments/assets/cb1f3b5f-6095-4264-9d3f-dd0ef1bf48ae" />
 
 
 # Olá! Eu sou a Icarus.
