@@ -28,7 +28,7 @@ Entusiasta de tecnologia, automação, análise de dados e desenvolvimento de so
 
 ---
 ```
-### 🗣️ Comunicação Sem Fronteiras
+ 🗣️ Comunicação Sem Fronteiras
 
  Português |  ████████████████████ | Nativo
  Inglês    |  ██████████████████░░ | Fluente/Proficiente
@@ -42,9 +42,10 @@ Entusiasta de tecnologia, automação, análise de dados e desenvolvimento de so
 
 <p>
 
-<img src="https://skillicons.dev/icons?i=python,mysql,php,git,github,vscode,linux"/>
+<img src="https://skillicons.dev/icons?i=python,mysql,php,git,github,vscode,linux,notion"/>
 
 </p>
+
 
 ### Ferramentas
 
